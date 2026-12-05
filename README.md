@@ -11,7 +11,7 @@ selected mode.
 - Applies a mode after confirmation
 - Automatic 15-second revert when the mode is not confirmed
 - `REC` resets the display mode to the Windows default
-- Backdrop and DefaultWideHD skins included
+- DefaultWideHD, Backdrop, Titan, Apollo and PureVisionHD skins included; a generic fallback covers all other installed skins (see `SKINNING.md`)
 
 ## Install
 
