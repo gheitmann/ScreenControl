@@ -42,6 +42,7 @@ namespace ScreenControl
             FillList();
             DisplayMode current = DisplayModes.Current();
             headerLabel.Label = "Screen Control";
+            GUIPropertyManager.SetProperty("#ScreenControl.Current", current == null ? string.Empty : current.Label);
             statusLabel.Label = current == null
                 ? "Current mode unknown"
                 : "Current: " + current.Label + "   |   OK: apply   REC: reset   BACK: exit";
