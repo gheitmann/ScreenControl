@@ -41,6 +41,8 @@ namespace ScreenControl
             modes = DisplayModes.Enumerate();
             FillList();
             DisplayMode current = DisplayModes.Current();
+            Log.Info("ScreenControl: loaded {0} display mode(s), current {1}", modes.Count,
+                current == null ? "unknown" : current.Label);
             headerLabel.Label = "Screen Control";
             GUIPropertyManager.SetProperty("#ScreenControl.Current", current == null ? string.Empty : current.Label);
             statusLabel.Label = current == null
@@ -113,10 +115,12 @@ namespace ScreenControl
                 {
                     previousMode = null;
                     statusLabel.Label = "Display mode reset to the Windows default.";
+                    Log.Info("ScreenControl: reset to Windows default (result=True)");
                 }
                 else
                 {
                     statusLabel.Label = "Could not reset the display mode.";
+                    Log.Info("ScreenControl: reset to Windows default (result=False)");
                 }
             }
         }
