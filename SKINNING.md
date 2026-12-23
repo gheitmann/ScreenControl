@@ -5,7 +5,12 @@ that file; the plugin DLL itself is skin-independent.
 
 ## Installation strategy
 
-The MPE1 installs:
+The MPE1 installs polished files for Backdrop, Titan and Apollo, per-skin
+layouts for all 26 selectable MediaPortal 1.39 skins (scaled from the generic
+layout to the skin reference resolution), and a generic fallback via
+`GenericSkinFile` into every other installed skin. Stock files on DefaultWideHD,
+LCARS, PureVisionHD 1080 and PureVisionHD 1080 XMAS 2026 are protected with
+`NeverOverwrite`; aMPed imports `aMPed.settings.xml`.
 
 - polished files for **DefaultWideHD**, **Backdrop**, **Titan**, **Apollo** and
   **PureVisionHD 1080** (including the XMAS variant)
