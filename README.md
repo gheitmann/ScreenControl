@@ -11,7 +11,7 @@ selected mode.
 - Applies a mode after confirmation
 - Automatic 15-second revert when the mode is not confirmed
 - `REC` resets the display mode to the Windows default
-- DefaultWideHD, Backdrop, Titan, Apollo and PureVisionHD skins included; a generic fallback covers all other installed skins (see `SKINNING.md`)
+- Window layout is provided by the maintained MediaPortal 1.39 skins (`ScreenControl.xml`); the plugin package ships no skin files
 
 ## Install
 
@@ -20,8 +20,8 @@ The release page provides an MPE1 (recommended) and a ZIP for manual install.
 1. Close MediaPortal.
 2. Copy `Plugins\Windows\ScreenControl.dll` to
    `<MediaPortal>\plugins\windows\ScreenControl.dll`.
-3. Copy `Skins\Backdrop\ScreenControl.xml` to
-   `<MediaPortal>\skin\Backdrop\ScreenControl.xml`.
+3. Use a skin that provides `ScreenControl.xml` (Backdrop, Titan and the
+   other maintained MediaPortal 1.39 skins do).
 4. Enable **Screen Control** in the plugins list and open it.
 
 ## Keys
